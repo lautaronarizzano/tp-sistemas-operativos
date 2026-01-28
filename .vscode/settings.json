@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "estructuras.h": "c",
+        "hello.h": "c",
+        "memoria.h": "c"
+    }
+}
